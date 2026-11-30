@@ -48,9 +48,8 @@ const byId = Object.fromEntries([...staff, ...lead].flatMap(([, pages]) => pages
 const select = (selector) => document.querySelector(selector);
 const main = select('#main');
 const esc = (value) => String(value ?? '').replace(/[&<>"']/g, (char) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[char]);
-const date = (value) => new Intl.DateTimeFormat('ru-RU',{dateStyle:'medium',timeStyle:'short'}).format(new Date(value));
 const route = () => location.hash.slice(2) || '';
-const heading = (title, desc = '') => `<h1>${esc(title)}</h1>${desc ? `<p class="subtitle desc">${esc(desc)}</p>` : ''}`;
+const heading = (title, desc = '') => `<header class="page-heading"><h1>${esc(title)}</h1>${desc ? `<p class="subtitle">${esc(desc)}</p>` : ''}</header>`;
 const button = (url, label, primary = false) => `<a class="btn${primary ? ' primary' : ''}" href="#/${url}">${esc(label)}</a>`;
 const empty = (message) => `<p class="empty">${esc(message)}</p>`;
 let reference;
@@ -124,18 +123,40 @@ const cabinet = 'https://vp-rmrp-service-portal.knitalbum4096.chatgpt.site/';
 const publicRoutes = new Set(['', 'promo', 'study', 'lectures', 'docs', 'forms']);
 const hubHref = (id) => (publicRoutes.has(id) ? '' : cabinet) + '#/' + id;
 
+const iconPaths = {
+  home: '<path d="m3 10 9-7 9 7v10H3z"/><path d="M9 20v-6h6v6"/>',
+  study: '<path d="M12 5.5C9 3.7 5.5 3.5 3 4.6v14.1c3-1 6.3-.7 9 1.1 2.7-1.8 6-2.1 9-1.1V4.6c-2.5-1.1-6-.9-9 .9zM12 5.5v14.3"/>',
+  lectures: '<rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-6-13 5 2.5-5 2.5z"/>',
+  reatt: '<rect x="5" y="5" width="14" height="16" rx="2"/><path d="M9 5V3h6v2m-6 8 2 2 4-4"/>',
+  promo: '<path d="m4 17 8-5 8 5M4 11l8-5 8 5"/>',
+  reports: '<path d="M6 3h9l4 4v14H6zM14 3v5h5M9 12h7m-7 4h7"/>',
+  forms: '<path d="M8 3h9l3 3v13H8zM5 6H4v15h13m-6-10h6m-6 4h6"/>',
+  premiums: '<circle cx="12" cy="12" r="8"/><path d="M9 9h4a1.5 1.5 0 0 1 0 3H9m0-3v7m0-1h5"/>',
+  docs: '<path d="M3 6h7l2 2h9v11H3zM3 9h18"/>',
+  management: '<path d="M12 3 20 6v6c0 4-3 7-8 9-5-2-8-5-8-9V6zM9 12l2 2 4-4"/>',
+  profile: '<circle cx="12" cy="8" r="3"/><path d="M5 20v-2a7 5 0 0 1 14 0v2"/>',
+  chart: '<path d="M4 20h16M6 16v-4m6 4V6m6 10V9"/>'
+};
+const leaderIcons = {queue:'reports',week:'reports',violations:'reatt',staff:'profile',people:'profile',users:'profile',
+  review:'reatt',courses:'study','edit-lectures':'lectures',exams:'forms',bank:'docs',access:'management',
+  analytics:'chart',laws:'docs',bases:'docs',media:'lectures',budget:'premiums',payouts:'premiums',audit:'reports',settings:'management'};
+
+function icon(id) {
+  return `<svg aria-hidden="true" class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${iconPaths[id] || iconPaths[leaderIcons[id]] || iconPaths.docs}</svg>`;
+}
+
 function navigation(current) {
   const active = current.startsWith('course/') ? 'study' : current;
-  select('#nav').innerHTML = `<a href="#/" ${active === '' ? 'aria-current="page"' : ''}>Главная</a>`
-    + staff.map(([label,pages])=>`<div class="group">${esc(label)}</div>${pages.map(([id,name])=>
-      `<a href="${hubHref(id)}" ${active===id?'aria-current="page"':''}>${esc(name)}</a>`).join('')}`).join('')
-    + `<div class="group">Руководство</div><a href="#/management" ${active==='management'?'aria-current="page"':''}>Все разделы руководства</a>`;
-  select('.profile').href = hubHref('profile');
+  const navLink = (id,name,href=hubHref(id)) => `<a href="${href}" ${active===id?'aria-current="page"':''}>${icon(id || 'home')}<span>${esc(name)}</span></a>`;
+  select('#nav').innerHTML = navLink('','Главная')
+    + staff.map(([label,pages])=>`<div class="group">${esc(label)}</div>${pages.map(([id,name])=>navLink(id,name)).join('')}`).join('')
+    + `<div class="group">Руководство</div>${navLink('management','Разделы руководства','#/management')}`;
+  select('.profile').innerHTML = icon('profile')+'<span>Мой профиль</span>';
 }
 
 function tiles(pages) {
   return `<div class="grid">${pages.map(([id,name,desc])=>
-    `<a href="${hubHref(id)}" class="card tile"><h3>${esc(name)}</h3><p>${esc(desc)}</p></a>`).join('')}</div>`;
+    `<a href="${hubHref(id)}" class="card tile"><span class="tile-icon">${icon(id)}</span><h3>${esc(name)}</h3><p>${esc(desc)}</p></a>`).join('')}</div>`;
 }
 
 function notFound() {
@@ -146,14 +167,23 @@ function render() {
   const current = route();
   navigation(current);
   if (!current) {
-    main.innerHTML=heading('Портал Военной полиции RMRP','Учебные материалы, рапорты, переаттестация и работа руководства.')
-      + `<div class="actions"><a class="btn primary" href="${cabinet}">Открыть личный кабинет</a>${button('management','Разделы руководства')}</div>
-        <h2 class="study-heading">Разделы сотрудника</h2>${tiles(staff.flatMap(([,pages])=>pages))}`;
+    main.innerHTML=`<section class="portal-hero" aria-labelledby="portal-title">
+      <div class="hero-content"><p class="hero-label">Служебный портал RMRP</p>
+      <h1 id="portal-title">Военная<br>полиция</h1>
+      <p class="hero-copy">Курсы, переаттестация и рапорты сотрудников.</p>
+      <div class="actions"><a class="btn primary" href="${cabinet}">Открыть личный кабинет</a>
+        ${button('promo','Нормы повышения')}</div></div>
+      </section>
+      <section class="dashboard-section" aria-labelledby="staff-title">
+      <div class="section-heading"><h2 id="staff-title">Разделы сотрудника</h2><a class="text-link" href="#/management">Руководство</a></div>
+      ${tiles(staff.flatMap(([,pages])=>pages))}
+      </section>`;
+
     return;
   }
   if (current==='management') {
     main.innerHTML=heading('Разделы руководства','Для работы в этих разделах войдите в кабинет с ролью руководства.')
-      + lead.map(([group,pages])=>`<h2>${esc(group)}</h2>${tiles(pages)}`).join('');
+      + lead.map(([group,pages])=>`<section class="dashboard-section"><h2>${esc(group)}</h2>${tiles(pages)}</section>`).join('');
     return;
   }
   if (current==='docs') {
@@ -189,6 +219,19 @@ function setMenu(open) {
   select('#menu').setAttribute('aria-expanded',String(open));
 }
 select('#menu').onclick=()=>setMenu(select('#menu').getAttribute('aria-expanded')!=='true');
+select('#side').addEventListener('click',event=>{
+  if (event.target.closest('a')) setMenu(false);
+});
+document.addEventListener('keydown',event=>{
+  if (event.key==='Escape' && select('#menu').getAttribute('aria-expanded')==='true') {
+    setMenu(false);
+    select('#menu').focus();
+  }
+});
+select('.skip-link').addEventListener('click',event=>{
+  event.preventDefault();
+  main.focus();
+});
 window.addEventListener('hashchange',()=>{
   if (!reference) return;
   setMenu(false);
