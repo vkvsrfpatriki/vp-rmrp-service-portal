@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Служебный портал ВП · RMRP</title>
+<link rel="stylesheet" href="./style.css">
+<script src="./reatt.js" defer></script>
+<script src="./portal.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <a href="#/" class="brand"><span class="brand-mark">ВП</span><span>Военная полиция<small>Служебный портал RMRP</small></span></a>
+  <button id="menu" class="menu" type="button" aria-expanded="false" aria-controls="side">Разделы</button>
+  <div class="modes" aria-label="Режим просмотра" hidden><button type="button" data-mode="staff">Сотрудник</button><button type="button" data-mode="lead">Руководство</button></div>
+</header>
+<div class="layout">
+  <aside id="side" aria-label="Навигация по порталу"><nav id="nav"></nav><a class="profile" href="#/profile">Мой профиль</a></aside>
+  <main id="main"><p>Загрузка портала…</p></main>
+</div>
+<div id="notice" class="notice" role="status" hidden></div>
+</body>
+</html>

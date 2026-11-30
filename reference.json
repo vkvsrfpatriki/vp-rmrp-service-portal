@@ -1,0 +1,1562 @@
+{
+  "promo": {
+    "source": "https://reflektpro.github.io/vp-exam/#/promo",
+    "asOf": "2026-11-30",
+    "items": [
+      {
+        "key": "postavka",
+        "name": "Участие в поставочном мероприятии",
+        "group": "main",
+        "points": 25,
+        "direct": false
+      },
+      {
+        "key": "otbitie",
+        "name": "Участие в отбитии гос. складов",
+        "group": "main",
+        "points": 25,
+        "direct": false
+      },
+      {
+        "key": "training",
+        "name": "Проведение тренировки для военнослужащих",
+        "group": "main",
+        "points": 30,
+        "direct": false
+      },
+      {
+        "key": "proc",
+        "name": "Передать проц. действия правоохранительным органам",
+        "group": "main",
+        "points": 50,
+        "direct": false
+      },
+      {
+        "key": "event6",
+        "name": "Организовать МП",
+        "group": "main",
+        "points": 30,
+        "direct": false
+      },
+      {
+        "key": "gmp_org",
+        "name": "Организовать ГМП",
+        "group": "main",
+        "points": 100,
+        "direct": false
+      },
+      {
+        "key": "pmp",
+        "name": "Проведение ПМП",
+        "group": "main",
+        "points": 15,
+        "direct": false
+      },
+      {
+        "key": "excursion",
+        "name": "Проведение экскурсий для граждан по территории ВЧ",
+        "group": "main",
+        "points": 50,
+        "direct": false
+      },
+      {
+        "key": "oath",
+        "name": "Принятие присяги у ВА",
+        "group": "main",
+        "points": 15,
+        "direct": false
+      },
+      {
+        "key": "kraz",
+        "name": "Участие в КРАЗе",
+        "group": "extra",
+        "points": 15,
+        "direct": false
+      },
+      {
+        "key": "kraz_otbitie",
+        "name": "Успешное отбитие КРАЗа",
+        "group": "extra",
+        "points": 35,
+        "direct": false
+      },
+      {
+        "key": "mp_visit",
+        "name": "Посетить МП",
+        "group": "extra",
+        "points": 20,
+        "direct": false
+      },
+      {
+        "key": "gmp",
+        "name": "Посетить ГМП",
+        "group": "extra",
+        "points": 50,
+        "direct": false
+      },
+      {
+        "key": "poverka",
+        "name": "Участие в вечерней поверке",
+        "group": "extra",
+        "points": 20,
+        "direct": false
+      },
+      {
+        "key": "post_kom",
+        "name": "Пост дежурный по комендатуре 60 минут",
+        "group": "extra",
+        "points": 25,
+        "direct": false
+      },
+      {
+        "key": "post_shtab",
+        "name": "Пост дежурный по штабу 60 минут",
+        "group": "extra",
+        "points": 25,
+        "direct": false
+      },
+      {
+        "key": "post_kpp1",
+        "name": "Пост дежурный по КПП - 1 60 минут",
+        "group": "extra",
+        "points": 25,
+        "direct": false
+      },
+      {
+        "key": "post_kpp2",
+        "name": "Пост дежурный по КПП - 2 60 минут",
+        "group": "extra",
+        "points": 25,
+        "direct": false
+      },
+      {
+        "key": "naryad",
+        "name": "Наряд ВП (КПП, патруль гарнизона, комендантский пост, 60 мин)",
+        "group": "extra",
+        "points": 25,
+        "direct": false
+      },
+      {
+        "key": "sso",
+        "name": "Участие в налёте в форме ССО",
+        "group": "extra",
+        "points": 20,
+        "direct": false
+      },
+      {
+        "key": "patrol_city",
+        "name": "Патруль по городу 60 минут",
+        "group": "extra",
+        "points": 25,
+        "direct": false
+      },
+      {
+        "key": "patrol_gar",
+        "name": "Патруль по гарнизону 60 минут",
+        "group": "extra",
+        "points": 25,
+        "direct": false
+      },
+      {
+        "key": "patrol_vch",
+        "name": "Патруль по ВЧ 60 минут",
+        "group": "extra",
+        "points": 25,
+        "direct": false
+      },
+      {
+        "key": "patrol",
+        "name": "Организация патрулирования",
+        "group": "extra",
+        "points": 25,
+        "direct": false
+      },
+      {
+        "key": "lecture_va",
+        "name": "Проведение лекции ВА",
+        "group": "extra",
+        "points": 30,
+        "direct": false
+      },
+      {
+        "key": "exam_va",
+        "name": "Проведение экзамена ВА",
+        "group": "extra",
+        "points": 50,
+        "direct": false
+      },
+      {
+        "key": "thanks",
+        "name": "Благодарность от руководства",
+        "group": "extra",
+        "points": 0,
+        "direct": true
+      },
+      {
+        "key": "city",
+        "name": "Вывести военнослужащего в город",
+        "group": "gu",
+        "points": 25,
+        "direct": false
+      },
+      {
+        "key": "reattest",
+        "name": "Провести переаттестацию",
+        "group": "gu",
+        "points": 50,
+        "direct": false
+      },
+      {
+        "key": "vzysk",
+        "name": "Написание рапорта на взыскание / выдача взыскания",
+        "group": "gu",
+        "points": 35,
+        "direct": false
+      },
+      {
+        "key": "vygovor",
+        "name": "Выговор, не из рапорта на взыскание",
+        "group": "gu",
+        "points": 50,
+        "direct": false
+      },
+      {
+        "key": "prof",
+        "name": "Организация профилактического мероприятия",
+        "group": "gu",
+        "points": 10,
+        "direct": false
+      },
+      {
+        "key": "prizyv",
+        "name": "Принять участие в призывных мероприятиях",
+        "group": "gu",
+        "points": 30,
+        "direct": false
+      },
+      {
+        "key": "guardhouse",
+        "name": "Посадить военнослужащего на гауптвахту",
+        "group": "gu",
+        "points": 75,
+        "direct": false
+      },
+      {
+        "key": "convoy",
+        "name": "Сопровождение колонны ВС РФ",
+        "group": "gu",
+        "points": 20,
+        "direct": false
+      },
+      {
+        "key": "complaint",
+        "name": "Рассмотрение жалобы на сотрудника ВС РФ",
+        "group": "gu",
+        "points": 20,
+        "direct": false
+      },
+      {
+        "key": "otrab",
+        "name": "Рассмотрение рапорта на отработку дисц. взыскания",
+        "group": "gu",
+        "points": 50,
+        "direct": false
+      },
+      {
+        "key": "obzhal",
+        "name": "Рассмотрение рапорта на обжалование дисц. взыскания",
+        "group": "gu",
+        "points": 50,
+        "direct": false
+      },
+      {
+        "key": "docs",
+        "name": "Проверка документов у личного состава",
+        "group": "gu",
+        "points": 10,
+        "direct": false
+      },
+      {
+        "key": "inspect",
+        "name": "Личный осмотр личного состава",
+        "group": "gu",
+        "points": 10,
+        "direct": false
+      },
+      {
+        "key": "lecture_vp",
+        "name": "Проведение лекции ВП",
+        "group": "gu",
+        "points": 0,
+        "direct": false
+      },
+      {
+        "key": "exam_vp",
+        "name": "Проведение экзамена ВП",
+        "group": "gu",
+        "points": 0,
+        "direct": false
+      },
+      {
+        "key": "soch",
+        "name": "Поиски и поимка СОЧ",
+        "group": "gu",
+        "points": 75,
+        "direct": false
+      },
+      {
+        "key": "vzysk_check",
+        "name": "Проверка рапортов на взыскание",
+        "group": "gu",
+        "points": 50,
+        "direct": false
+      }
+    ],
+    "ladder": [
+      {
+        "rank": "Сержант",
+        "to": "Старший сержант",
+        "points": 200,
+        "need": {
+          "post_kpp1": 1,
+          "postavka": 5
+        }
+      },
+      {
+        "rank": "Старший сержант",
+        "to": "Старшина",
+        "points": 400,
+        "need": {
+          "naryad": 1,
+          "vzysk": 2,
+          "prof": 1
+        }
+      },
+      {
+        "rank": "Старшина",
+        "to": "Прапорщик",
+        "points": 600,
+        "need": {
+          "naryad": 1,
+          "prof": 3,
+          "vzysk": 2
+        }
+      },
+      {
+        "rank": "Прапорщик",
+        "to": "Старший прапорщик",
+        "points": 700,
+        "need": {
+          "naryad": 2,
+          "prof": 3,
+          "vzysk": 2
+        }
+      },
+      {
+        "rank": "Старший прапорщик",
+        "to": "Младший лейтенант",
+        "points": 850,
+        "need": {
+          "patrol": 2,
+          "prizyv": 1
+        }
+      },
+      {
+        "rank": "Младший лейтенант",
+        "to": "Лейтенант",
+        "points": 1000,
+        "need": {
+          "patrol": 1,
+          "prof": 3,
+          "prizyv": 2
+        }
+      },
+      {
+        "rank": "Лейтенант",
+        "to": "Старший лейтенант",
+        "points": 1200,
+        "need": {
+          "patrol_gar": 1,
+          "prof": 6,
+          "vygovor": 3
+        }
+      },
+      {
+        "rank": "Старший лейтенант",
+        "to": "Капитан",
+        "points": 1500,
+        "need": {
+          "prof": 6,
+          "vygovor": 5,
+          "prizyv": 3,
+          "proc": 3
+        }
+      }
+    ],
+    "missingPoints": false,
+    "pointsPerItem": 100,
+    "courses": {
+      "all": [],
+      "by_rank": {
+        "Старший сержант": [
+          3,
+          7
+        ],
+        "Старшина": [
+          8
+        ],
+        "Прапорщик": [
+          4
+        ],
+        "Старший прапорщик": [
+          2
+        ],
+        "Лейтенант": [
+          5
+        ],
+        "Старший лейтенант": [
+          6
+        ]
+      }
+    }
+  },
+  "study": {
+    "source": "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/README.md",
+    "courses": [
+      {
+        "id": "3",
+        "title": "Курс 1. Основы ГУ ВП",
+        "topics": [
+          {
+            "slug": "osnovy",
+            "title": "Основы ГУ ВП"
+          }
+        ]
+      },
+      {
+        "id": "4",
+        "title": "Курс 2. Уставы",
+        "topics": [
+          {
+            "slug": "du",
+            "title": "Дисциплинарный устав (ДУ)"
+          },
+          {
+            "slug": "vu",
+            "title": "Внутренний устав (ВУ)"
+          },
+          {
+            "slug": "su",
+            "title": "Строевой устав (СУ)"
+          },
+          {
+            "slug": "kps",
+            "title": "Устав караульно-постовой службы (КПС)"
+          }
+        ]
+      },
+      {
+        "id": "2",
+        "title": "Курс 3. Кодексы",
+        "topics": [
+          {
+            "slug": "pk",
+            "title": "Процессуальный кодекс (ПК)"
+          },
+          {
+            "slug": "upk",
+            "title": "Уголовно-процессуальный кодекс (УПК)"
+          },
+          {
+            "slug": "uk",
+            "title": "Уголовный кодекс (УК)"
+          },
+          {
+            "slug": "koap",
+            "title": "КоАП"
+          }
+        ]
+      },
+      {
+        "id": "5",
+        "title": "Курс 4. Федеральные законы и Трудовой кодекс",
+        "topics": [
+          {
+            "slug": "fz-oborona",
+            "title": "ФЗ «Об обороне»"
+          },
+          {
+            "slug": "fz-oruzhie",
+            "title": "ФЗ «Об оружии»"
+          },
+          {
+            "slug": "fz-territorii",
+            "title": "ФЗ о закрытых и охраняемых территориях"
+          },
+          {
+            "slug": "fz-gostayna",
+            "title": "ФЗ «О государственной тайне»"
+          },
+          {
+            "slug": "fz-gossluzhba",
+            "title": "ФЗ «О государственной службе»"
+          },
+          {
+            "slug": "fz-vozduh",
+            "title": "ФЗ «О воздушном пространстве»"
+          },
+          {
+            "slug": "fkz-rezhimy",
+            "title": "ФКЗ «Об особых правовых режимах»"
+          },
+          {
+            "slug": "tk",
+            "title": "Трудовой кодекс (ТК)"
+          }
+        ]
+      },
+      {
+        "id": "6",
+        "title": "Курс 5. OOC-правила проекта",
+        "topics": [
+          {
+            "slug": "ooc-poip",
+            "title": "Правила ограблений и поставок (ПОиП)"
+          },
+          {
+            "slug": "ooc-ft",
+            "title": "Правила нападения и обороны федеральной тюрьмы"
+          },
+          {
+            "slug": "ooc-pks",
+            "title": "Правила криминальных событий (ПКС)"
+          },
+          {
+            "slug": "ooc-nalety",
+            "title": "Правила налётов"
+          },
+          {
+            "slug": "ooc-kraz",
+            "title": "Правила войны за КрАЗ"
+          },
+          {
+            "slug": "ooc-opgo",
+            "title": "Основные правила государственных организаций (ОПГО)"
+          },
+          {
+            "slug": "psy",
+            "title": "Основы психологии"
+          }
+        ]
+      },
+      {
+        "id": "7",
+        "title": "Стажёр ВП",
+        "topics": [
+          {
+            "slug": "osnovy",
+            "title": "Основы ГУ ВП"
+          },
+          {
+            "slug": "p1-rabota",
+            "title": "Работа стажёра ВП"
+          }
+        ]
+      },
+      {
+        "id": "8",
+        "title": "Инспектор ВП",
+        "topics": [
+          {
+            "slug": "p2-rabota",
+            "title": "Работа инспектора ВП"
+          }
+        ]
+      },
+      {
+        "id": "9",
+        "title": "Инструктор ВП",
+        "topics": [
+          {
+            "slug": "p3-rabota",
+            "title": "Работа инструктора"
+          }
+        ]
+      },
+      {
+        "id": "10",
+        "title": "Инспектор комендатуры",
+        "topics": [
+          {
+            "slug": "p4-rabota",
+            "title": "Работа инспектора комендатуры"
+          }
+        ]
+      }
+    ],
+    "topics": {
+      "du": {
+        "title": "Дисциплинарный устав (ДУ)",
+        "full": "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/du/vygruzka.md",
+        "status": "draft",
+        "lectures": [
+          {
+            "n": 1,
+            "title": "Лекция 1. Общие положения и виды взысканий",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/du/vygruzka.md?plain=1#L5-L48"
+            ]
+          },
+          {
+            "n": 2,
+            "title": "Лекция 2. Дисциплинарная власть, порядок производства и обстоятельства",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/du/vygruzka.md?plain=1#L50-L83"
+            ]
+          },
+          {
+            "n": 3,
+            "title": "Лекция 3. Таблица нарушений: часть 1",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/du/vygruzka.md?plain=1#L85-L266"
+            ]
+          },
+          {
+            "n": 4,
+            "title": "Лекция 4. Таблица нарушений: часть 2",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/du/vygruzka.md?plain=1#L268-L415"
+            ]
+          },
+          {
+            "n": 5,
+            "title": "Лекция 5. Снятие взысканий, обжалование, ответственность ГУ ВП, поощрения",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/du/vygruzka.md?plain=1#L417-L448"
+            ]
+          }
+        ]
+      },
+      "fkz-rezhimy": {
+        "title": "ФКЗ «Об особых правовых режимах»",
+        "full": "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fkz-rezhimy/vygruzka.md",
+        "status": "draft",
+        "lectures": [
+          {
+            "n": 1,
+            "title": "Лекция 1. Чрезвычайное положение",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fkz-rezhimy/vygruzka.md?plain=1#L5-L40"
+            ]
+          },
+          {
+            "n": 2,
+            "title": "Лекция 2. Меры при ЧП и комендант территории",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fkz-rezhimy/vygruzka.md?plain=1#L42-L87"
+            ]
+          },
+          {
+            "n": 3,
+            "title": "Лекция 3. Военное положение",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fkz-rezhimy/vygruzka.md?plain=1#L89-L102"
+            ]
+          },
+          {
+            "n": 4,
+            "title": "Лекция 4. Меры при военном положении",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fkz-rezhimy/vygruzka.md?plain=1#L104-L151"
+            ]
+          },
+          {
+            "n": 5,
+            "title": "Лекция 5. Режим контртеррористической операции",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fkz-rezhimy/vygruzka.md?plain=1#L153-L216"
+            ]
+          }
+        ]
+      },
+      "fz-gossluzhba": {
+        "title": "ФЗ «О государственной службе»",
+        "full": "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-gossluzhba/vygruzka.md",
+        "status": "draft",
+        "lectures": [
+          {
+            "n": 1,
+            "title": "Лекция 1. Общие положения и этика госслужащего",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-gossluzhba/vygruzka.md?plain=1#L5-L48"
+            ]
+          },
+          {
+            "n": 2,
+            "title": "Лекция 2. Военная служба",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-gossluzhba/vygruzka.md?plain=1#L50-L87"
+            ]
+          },
+          {
+            "n": 3,
+            "title": "Лекция 3. Воинские звания",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-gossluzhba/vygruzka.md?plain=1#L89-L110"
+            ]
+          },
+          {
+            "n": 4,
+            "title": "Лекция 4. Внешний вид и форма одежды",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-gossluzhba/vygruzka.md?plain=1#L112-L173"
+            ]
+          },
+          {
+            "n": 5,
+            "title": "Лекция 5. Запрет на работу в госорганах и ответственность",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-gossluzhba/vygruzka.md?plain=1#L175-L204"
+            ]
+          }
+        ]
+      },
+      "fz-gostayna": {
+        "title": "ФЗ «О государственной тайне»",
+        "full": "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-gostayna/vygruzka.md",
+        "status": "draft",
+        "lectures": [
+          {
+            "n": 1,
+            "title": "Лекция 1. Предмет и основные понятия",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-gostayna/vygruzka.md?plain=1#L5-L32"
+            ]
+          },
+          {
+            "n": 2,
+            "title": "Лекция 2. Что составляет государственную тайну",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-gostayna/vygruzka.md?plain=1#L34-L83"
+            ]
+          },
+          {
+            "n": 3,
+            "title": "Лекция 3. Отнесение и рассекречивание",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-gostayna/vygruzka.md?plain=1#L85-L102"
+            ]
+          },
+          {
+            "n": 4,
+            "title": "Лекция 4. Допуск, его прекращение и ответственность",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-gostayna/vygruzka.md?plain=1#L104-L159"
+            ]
+          }
+        ]
+      },
+      "fz-oborona": {
+        "title": "ФЗ «Об обороне»",
+        "full": "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-oborona/vygruzka.md",
+        "status": "draft",
+        "lectures": [
+          {
+            "n": 1,
+            "title": "Лекция 1. Основы обороны и руководство ВС",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-oborona/vygruzka.md?plain=1#L5-L32"
+            ]
+          },
+          {
+            "n": 2,
+            "title": "Лекция 2. Вооружённые Силы: задачи и привлечение",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-oborona/vygruzka.md?plain=1#L34-L71"
+            ]
+          },
+          {
+            "n": 3,
+            "title": "Лекция 3. Обязанности и права Вооружённых Сил",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-oborona/vygruzka.md?plain=1#L73-L124"
+            ]
+          },
+          {
+            "n": 4,
+            "title": "Лекция 4. Деятельность ВС: служба войск и применение оружия",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-oborona/vygruzka.md?plain=1#L126-L169"
+            ]
+          }
+        ]
+      },
+      "fz-oruzhie": {
+        "title": "ФЗ «Об оружии»",
+        "full": "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-oruzhie/vygruzka.md",
+        "status": "draft",
+        "lectures": [
+          {
+            "n": 1,
+            "title": "Лекция 1. Основные понятия и виды оружия",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-oruzhie/vygruzka.md?plain=1#L5-L48"
+            ]
+          },
+          {
+            "n": 2,
+            "title": "Лекция 2. Гражданское и служебное оружие",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-oruzhie/vygruzka.md?plain=1#L50-L85"
+            ]
+          },
+          {
+            "n": 3,
+            "title": "Лекция 3. Ограничения оборота и ношение СИБЗ",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-oruzhie/vygruzka.md?plain=1#L87-L132"
+            ]
+          },
+          {
+            "n": 4,
+            "title": "Лекция 4. Контроль и лицензии сотрудников",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-oruzhie/vygruzka.md?plain=1#L134-L265"
+            ]
+          }
+        ]
+      },
+      "fz-territorii": {
+        "title": "ФЗ «О государственной собственности, закрытых и охраняемых территориях»",
+        "full": "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-territorii/vygruzka.md",
+        "status": "draft",
+        "lectures": [
+          {
+            "n": 1,
+            "title": "Лекция 1. Основные понятия и допуск",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-territorii/vygruzka.md?plain=1#L5-L84"
+            ]
+          },
+          {
+            "n": 2,
+            "title": "Лекция 2. Государственные территории и право прохождения",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-territorii/vygruzka.md?plain=1#L86-L129"
+            ]
+          },
+          {
+            "n": 3,
+            "title": "Лекция 3. Территории Вооружённых Сил",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-territorii/vygruzka.md?plain=1#L131-L162"
+            ]
+          },
+          {
+            "n": 4,
+            "title": "Лекция 4. Пропускной режим и виды пропусков",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-territorii/vygruzka.md?plain=1#L164-L523"
+            ]
+          },
+          {
+            "n": 5,
+            "title": "Лекция 5. КПЗ и учреждения исполнения наказаний",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-territorii/vygruzka.md?plain=1#L525-L562"
+            ]
+          }
+        ]
+      },
+      "fz-vozduh": {
+        "title": "ФЗ «О воздушном пространстве»",
+        "full": "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-vozduh/vygruzka.md",
+        "status": "draft",
+        "lectures": [
+          {
+            "n": 1,
+            "title": "Лекция 1. Взлёт и посадка воздушных судов",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-vozduh/vygruzka.md?plain=1#L5-L16"
+            ]
+          },
+          {
+            "n": 2,
+            "title": "Лекция 2. Порядок использования воздушного пространства",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-vozduh/vygruzka.md?plain=1#L18-L31"
+            ]
+          },
+          {
+            "n": 3,
+            "title": "Лекция 3. Использование пространства и государственная авиация",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-vozduh/vygruzka.md?plain=1#L33-L84"
+            ]
+          },
+          {
+            "n": 4,
+            "title": "Лекция 4. Запреты и ответственность",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/fz-vozduh/vygruzka.md?plain=1#L86-L155"
+            ]
+          }
+        ]
+      },
+      "koap": {
+        "title": "Кодекс об административных правонарушениях (КоАП)",
+        "full": "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/koap/vygruzka.md",
+        "status": "draft",
+        "lectures": [
+          {
+            "n": 1,
+            "title": "Лекция 1. Общие положения и вина",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/koap/vygruzka.md?plain=1#L5-L42"
+            ]
+          },
+          {
+            "n": 2,
+            "title": "Лекция 2. Административные наказания и их назначение",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/koap/vygruzka.md?plain=1#L44-L109"
+            ]
+          },
+          {
+            "n": 3,
+            "title": "Лекция 3. Общественный порядок и неповиновение",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/koap/vygruzka.md?plain=1#L111-L164"
+            ]
+          },
+          {
+            "n": 4,
+            "title": "Лекция 4. Дорожные правонарушения, важные для патруля",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/koap/vygruzka.md?plain=1#L166-L241"
+            ]
+          }
+        ]
+      },
+      "kps": {
+        "title": "Устав караульно-постовой службы (КПС)",
+        "full": "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/kps/vygruzka.md",
+        "status": "draft",
+        "lectures": [
+          {
+            "n": 1,
+            "title": "Лекция 1. Общие положения караульной службы",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/kps/vygruzka.md?plain=1#L5-L34"
+            ]
+          },
+          {
+            "n": 2,
+            "title": "Лекция 2. Постовая служба: посты и заступление",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/kps/vygruzka.md?plain=1#L36-L77"
+            ]
+          },
+          {
+            "n": 3,
+            "title": "Лекция 3. Запреты и обязанности на постах",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/kps/vygruzka.md?plain=1#L79-L120",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/kps/vygruzka.md?plain=1#L122-L125"
+            ]
+          },
+          {
+            "n": 4,
+            "title": "Лекция 4. Въезд, пропуска и порядок на территории",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/kps/vygruzka.md?plain=1#L127-L136",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/kps/vygruzka.md?plain=1#L138-L141"
+            ]
+          }
+        ]
+      },
+      "ooc-ft": {
+        "title": "Правила нападения и обороны федеральной тюрьмы",
+        "full": "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-ft/vygruzka.md",
+        "status": "draft",
+        "lectures": [
+          {
+            "n": 1,
+            "title": "Лекция 1. Кто, когда и в каком составе нападает",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-ft/vygruzka.md?plain=1#L5-L20",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-ft/vygruzka.md?plain=1#L22-L26"
+            ]
+          },
+          {
+            "n": 2,
+            "title": "Лекция 2. Ограничения во время нападения",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-ft/vygruzka.md?plain=1#L28-L43",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-ft/vygruzka.md?plain=1#L45-L49"
+            ]
+          },
+          {
+            "n": 3,
+            "title": "Лекция 3. Правила для государственных организаций",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-ft/vygruzka.md?plain=1#L51-L64",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-ft/vygruzka.md?plain=1#L66-L71"
+            ]
+          },
+          {
+            "n": 4,
+            "title": "Лекция 4. Правила для криминальных организаций",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-ft/vygruzka.md?plain=1#L73-L84",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-ft/vygruzka.md?plain=1#L86-L90"
+            ]
+          }
+        ]
+      },
+      "ooc-kraz": {
+        "title": "Правила войны за КрАЗ",
+        "full": "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-kraz/vygruzka.md",
+        "status": "draft",
+        "lectures": [
+          {
+            "n": 1,
+            "title": "Лекция 1. Общие положения войны за КрАЗ",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-kraz/vygruzka.md?plain=1#L5-L22",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-kraz/vygruzka.md?plain=1#L24-L28"
+            ]
+          },
+          {
+            "n": 2,
+            "title": "Лекция 2. Территория и транспорт",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-kraz/vygruzka.md?plain=1#L30-L49",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-kraz/vygruzka.md?plain=1#L51-L55"
+            ]
+          },
+          {
+            "n": 3,
+            "title": "Лекция 3. Участие и поведение на событии",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-kraz/vygruzka.md?plain=1#L57-L72",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-kraz/vygruzka.md?plain=1#L74-L78"
+            ]
+          },
+          {
+            "n": 4,
+            "title": "Лекция 4. Запреты на позиции, снаряжение и последствия нарушений",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-kraz/vygruzka.md?plain=1#L80-L91",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-kraz/vygruzka.md?plain=1#L93-L97"
+            ]
+          }
+        ]
+      },
+      "ooc-nalety": {
+        "title": "Правила налётов",
+        "full": "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-nalety/vygruzka.md",
+        "status": "draft",
+        "lectures": [
+          {
+            "n": 1,
+            "title": "Лекция 1. Стороны налёта и общие положения",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-nalety/vygruzka.md?plain=1#L5-L22",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-nalety/vygruzka.md?plain=1#L24-L28"
+            ]
+          },
+          {
+            "n": 2,
+            "title": "Лекция 2. Гражданские, транспорт и территория",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-nalety/vygruzka.md?plain=1#L30-L53",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-nalety/vygruzka.md?plain=1#L55-L59"
+            ]
+          },
+          {
+            "n": 3,
+            "title": "Лекция 3. Кто может участвовать",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-nalety/vygruzka.md?plain=1#L61-L76",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-nalety/vygruzka.md?plain=1#L78-L82"
+            ]
+          },
+          {
+            "n": 4,
+            "title": "Лекция 4. Правила открытия огня обороняющейся стороной",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-nalety/vygruzka.md?plain=1#L84-L115",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-nalety/vygruzka.md?plain=1#L117-L121"
+            ]
+          }
+        ]
+      },
+      "ooc-opgo": {
+        "title": "Основные правила государственных организаций (ОПГО)",
+        "full": "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-opgo/vygruzka.md",
+        "status": "draft",
+        "lectures": [
+          {
+            "n": 1,
+            "title": "Лекция 1. Кто такие госслужащие и главные запреты",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-opgo/vygruzka.md?plain=1#L5-L58",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-opgo/vygruzka.md?plain=1#L60-L64"
+            ]
+          },
+          {
+            "n": 2,
+            "title": "Лекция 2. Задержание и процессуальные действия",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-opgo/vygruzka.md?plain=1#L66-L93",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-opgo/vygruzka.md?plain=1#L95-L100"
+            ]
+          },
+          {
+            "n": 3,
+            "title": "Лекция 3. Служебная дисциплина",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-opgo/vygruzka.md?plain=1#L102-L223",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-opgo/vygruzka.md?plain=1#L225-L229"
+            ]
+          },
+          {
+            "n": 4,
+            "title": "Лекция 4. Взаимоотношения фракций и Вооружённые Силы",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-opgo/vygruzka.md?plain=1#L231-L266",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-opgo/vygruzka.md?plain=1#L268-L272"
+            ]
+          },
+          {
+            "n": 5,
+            "title": "Лекция 5. Переводы, увольнения и отстранения",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-opgo/vygruzka.md?plain=1#L274-L373",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-opgo/vygruzka.md?plain=1#L375-L379"
+            ]
+          }
+        ]
+      },
+      "ooc-pks": {
+        "title": "Правила криминальных событий (ПКС)",
+        "full": "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-pks/vygruzka.md",
+        "status": "draft",
+        "lectures": [
+          {
+            "n": 1,
+            "title": "Лекция 1. Захват государственного здания: цели и условия",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-pks/vygruzka.md?plain=1#L5-L30",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-pks/vygruzka.md?plain=1#L32-L36"
+            ]
+          },
+          {
+            "n": 2,
+            "title": "Лекция 2. Ход захвата: заложники, переговоры, время",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-pks/vygruzka.md?plain=1#L38-L59",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-pks/vygruzka.md?plain=1#L61-L66"
+            ]
+          },
+          {
+            "n": 3,
+            "title": "Лекция 3. Что запрещено захватчикам",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-pks/vygruzka.md?plain=1#L68-L97",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-pks/vygruzka.md?plain=1#L99-L103"
+            ]
+          },
+          {
+            "n": 4,
+            "title": "Лекция 4. Действия государственных организаций",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-pks/vygruzka.md?plain=1#L105-L142",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-pks/vygruzka.md?plain=1#L144-L149"
+            ]
+          }
+        ]
+      },
+      "ooc-poip": {
+        "title": "Правила ограблений и поставок (ПОиП)",
+        "full": "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-poip/vygruzka.md",
+        "status": "draft",
+        "lectures": [
+          {
+            "n": 1,
+            "title": "Лекция 1. Поставки и ограбления: общие положения",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-poip/vygruzka.md?plain=1#L5-L52",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-poip/vygruzka.md?plain=1#L54-L58"
+            ]
+          },
+          {
+            "n": 2,
+            "title": "Лекция 2. Огонь, транспорт и снаряжение",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-poip/vygruzka.md?plain=1#L60-L117",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-poip/vygruzka.md?plain=1#L119-L123"
+            ]
+          },
+          {
+            "n": 3,
+            "title": "Лекция 3. Кто участвует и на чём",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-poip/vygruzka.md?plain=1#L125-L154",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-poip/vygruzka.md?plain=1#L156-L161"
+            ]
+          },
+          {
+            "n": 4,
+            "title": "Лекция 4. Перекрытия и колонна",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-poip/vygruzka.md?plain=1#L163-L226",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/ooc-poip/vygruzka.md?plain=1#L228-L233"
+            ]
+          }
+        ]
+      },
+      "osnovy": {
+        "title": "Основы ГУ ВП",
+        "full": "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/osnovy/vygruzka.md",
+        "status": "draft",
+        "lectures": [
+          {
+            "n": 1,
+            "title": "Лекция 1. ГУ ВП: место в бригаде и структура",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/osnovy/vygruzka.md?plain=1#L4-L23",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/osnovy/vygruzka.md?plain=1#L25-L33"
+            ]
+          },
+          {
+            "n": 2,
+            "title": "Лекция 2. Задачи и полномочия подразделений ГУ ВП",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/osnovy/vygruzka.md?plain=1#L35-L48",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/osnovy/vygruzka.md?plain=1#L50-L61",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/osnovy/vygruzka.md?plain=1#L66-L77"
+            ]
+          },
+          {
+            "n": 3,
+            "title": "Лекция 3. Дисциплинарная практика: меры, взыскания, сроки",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/osnovy/vygruzka.md?plain=1#L79-L91",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/osnovy/vygruzka.md?plain=1#L96-L114",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/osnovy/vygruzka.md?plain=1#L119-L122"
+            ]
+          },
+          {
+            "n": 4,
+            "title": "Лекция 4. Действия ВП по тревоге, связь и общение с гражданскими",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/osnovy/vygruzka.md?plain=1#L124-L145",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/osnovy/vygruzka.md?plain=1#L150-L158",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/osnovy/vygruzka.md?plain=1#L163-L166"
+            ]
+          },
+          {
+            "n": 5,
+            "title": "Лекция 5. Служба в ГУ ВП: отчёт, план, портал",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/osnovy/vygruzka.md?plain=1#L168-L190",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/osnovy/vygruzka.md?plain=1#L199-L206"
+            ]
+          }
+        ]
+      },
+      "pk": {
+        "title": "Процессуальный кодекс (ПК)",
+        "full": "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/pk/vygruzka.md",
+        "status": "ready",
+        "lectures": [
+          {
+            "n": 1,
+            "title": "Лекция 1. Правовой статус Военной полиции и её юрисдикция на охраняемых и закрытых территориях",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/pk/vygruzka.md?plain=1#L3-L75"
+            ]
+          },
+          {
+            "n": 2,
+            "title": "Лекция 2. Задержание: понятие, сроки, основания и порядок проведения",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/pk/vygruzka.md?plain=1#L76-L160"
+            ]
+          },
+          {
+            "n": 3,
+            "title": "Лекция 3. Права задержанного, их разъяснение и реализация. Адвокат",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/pk/vygruzka.md?plain=1#L161-L221"
+            ]
+          },
+          {
+            "n": 4,
+            "title": "Лекция 4. Личный обыск и досмотр, изъятие, доказательства, видеофиксация, протоколы",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/pk/vygruzka.md?plain=1#L222-L300"
+            ]
+          },
+          {
+            "n": 5,
+            "title": "Лекция 5. Особые категории задерживаемых, передача, освобождение, гауптвахта и ответственность сотрудника",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/pk/vygruzka.md?plain=1#L301-L505"
+            ]
+          }
+        ]
+      },
+      "psy": {
+        "title": "Основы психологии",
+        "full": "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/psy/vygruzka.md",
+        "status": "draft",
+        "lectures": [
+          {
+            "n": 1,
+            "title": "Лекция 1. Профессиональная позиция сотрудника ВП",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/psy/vygruzka.md?plain=1#L4-L15",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/psy/vygruzka.md?plain=1#L22-L30"
+            ]
+          },
+          {
+            "n": 2,
+            "title": "Лекция 2. Как не допустить конфликт",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/psy/vygruzka.md?plain=1#L32-L52"
+            ]
+          },
+          {
+            "n": 3,
+            "title": "Лекция 3. Агрессивный задержанный: что происходит и что делать",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/psy/vygruzka.md?plain=1#L59-L83"
+            ]
+          },
+          {
+            "n": 4,
+            "title": "Лекция 4. Правила коммуникации: слова, тон, дистанция",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/psy/vygruzka.md?plain=1#L93-L122"
+            ]
+          },
+          {
+            "n": 5,
+            "title": "Лекция 5. Этика сотрудника и работа после конфликта",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/psy/vygruzka.md?plain=1#L133-L147",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/psy/vygruzka.md?plain=1#L149-L155"
+            ]
+          }
+        ]
+      },
+      "su": {
+        "title": "Строевой устав (СУ)",
+        "full": "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/su/vygruzka.md",
+        "status": "draft",
+        "lectures": [
+          {
+            "n": 1,
+            "title": "Лекция 1. Общие положения и обязанности в строю",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/su/vygruzka.md?plain=1#L5-L48",
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/su/vygruzka.md?plain=1#L50-L54"
+            ]
+          },
+          {
+            "n": 2,
+            "title": "Лекция 2. Строевые приёмы и движения",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/su/vygruzka.md?plain=1#L56-L71"
+            ]
+          },
+          {
+            "n": 3,
+            "title": "Лекция 3. Воинское приветствие",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/su/vygruzka.md?plain=1#L73-L86"
+            ]
+          },
+          {
+            "n": 4,
+            "title": "Лекция 4. Выход из строя, возвращение в строй, подход к начальнику",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/su/vygruzka.md?plain=1#L88-L107"
+            ]
+          }
+        ]
+      },
+      "tk": {
+        "title": "Трудовой кодекс (ТК)",
+        "full": "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/tk/vygruzka.md",
+        "status": "draft",
+        "lectures": [
+          {
+            "n": 1,
+            "title": "Лекция 1. Принципы трудового законодательства",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/tk/vygruzka.md?plain=1#L5-L88"
+            ]
+          },
+          {
+            "n": 2,
+            "title": "Лекция 2. Стороны, права и обязанности, трудовой договор",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/tk/vygruzka.md?plain=1#L90-L177"
+            ]
+          },
+          {
+            "n": 3,
+            "title": "Лекция 3. Отстранение и прекращение трудового договора",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/tk/vygruzka.md?plain=1#L179-L298"
+            ]
+          },
+          {
+            "n": 4,
+            "title": "Лекция 4. Рабочее время, отдых и отпуск",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/tk/vygruzka.md?plain=1#L300-L383"
+            ]
+          },
+          {
+            "n": 5,
+            "title": "Лекция 5. Дисциплина труда: поощрения и взыскания",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/tk/vygruzka.md?plain=1#L385-L444"
+            ]
+          }
+        ]
+      },
+      "uk": {
+        "title": "Уголовный кодекс (УК)",
+        "full": "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/uk/vygruzka.md",
+        "status": "draft",
+        "lectures": [
+          {
+            "n": 1,
+            "title": "Лекция 1. Принципы и понятие преступления",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/uk/vygruzka.md?plain=1#L5-L50"
+            ]
+          },
+          {
+            "n": 2,
+            "title": "Лекция 2. Обстоятельства, исключающие преступность деяния",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/uk/vygruzka.md?plain=1#L52-L81"
+            ]
+          },
+          {
+            "n": 3,
+            "title": "Лекция 3. Должностные преступления",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/uk/vygruzka.md?plain=1#L83-L186"
+            ]
+          },
+          {
+            "n": 4,
+            "title": "Лекция 4. Преступления против порядка управления и правосудия",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/uk/vygruzka.md?plain=1#L188-L251"
+            ]
+          },
+          {
+            "n": 5,
+            "title": "Лекция 5. Общественная безопасность, оружие и государственная тайна",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/uk/vygruzka.md?plain=1#L253-L322"
+            ]
+          }
+        ]
+      },
+      "upk": {
+        "title": "Уголовно-процессуальный кодекс (УПК)",
+        "full": "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/upk/vygruzka.md",
+        "status": "draft",
+        "lectures": [
+          {
+            "n": 1,
+            "title": "Лекция 1. Основы и участники: орган дознания и дознаватель",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/upk/vygruzka.md?plain=1#L5-L66"
+            ]
+          },
+          {
+            "n": 2,
+            "title": "Лекция 2. Доказательства",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/upk/vygruzka.md?plain=1#L68-L137"
+            ]
+          },
+          {
+            "n": 3,
+            "title": "Лекция 3. Возбуждение уголовного дела: заявление и рапорт",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/upk/vygruzka.md?plain=1#L139-L204"
+            ]
+          },
+          {
+            "n": 4,
+            "title": "Лекция 4. Следственные действия: осмотр, обыск, допрос, привод",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/upk/vygruzka.md?plain=1#L206-L311"
+            ]
+          },
+          {
+            "n": 5,
+            "title": "Лекция 5. Оперативно-розыскная деятельность",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/upk/vygruzka.md?plain=1#L313-L372"
+            ]
+          }
+        ]
+      },
+      "vu": {
+        "title": "Внутренний устав (ВУ)",
+        "full": "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/vu/vygruzka.md",
+        "status": "draft",
+        "lectures": [
+          {
+            "n": 1,
+            "title": "Лекция 1. Общие положения",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/vu/vygruzka.md?plain=1#L5-L42"
+            ]
+          },
+          {
+            "n": 2,
+            "title": "Лекция 2. Права и обязанности военнослужащих",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/vu/vygruzka.md?plain=1#L44-L133"
+            ]
+          },
+          {
+            "n": 3,
+            "title": "Лекция 3. Взыскания, поощрения и субординация",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/vu/vygruzka.md?plain=1#L135-L326"
+            ]
+          },
+          {
+            "n": 4,
+            "title": "Лекция 4. Основные запреты военнослужащих",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/vu/vygruzka.md?plain=1#L328-L465"
+            ]
+          },
+          {
+            "n": 5,
+            "title": "Лекция 5. Регламент действий и кадровая отчётность",
+            "parts": [
+              "https://github.com/reflektpro/vp-exam/blob/a4ab55dcb74be4c50193f74e0212ee0daee225ff/content/vu/vygruzka.md?plain=1#L467-L610"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
