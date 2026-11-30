@@ -81,13 +81,13 @@ function promotionRules() {
     ? 'Один недостающий пункт можно закрыть ' + promo.pointsPerItem + ' баллами сверх нормы.'
     : 'Все обязательные пункты нужно выполнить. Баллы их не заменяют.';
   return `<p>${esc(note)}</p><div class="scroll"><table><thead><tr><th>Ступень</th><th>Баллы</th><th>Обязательные работы</th><th>Курсы</th></tr></thead><tbody>${ladder}</tbody></table></div>
-    <h3 class="study-heading">Баллы за работы</h3>${catalog}<p class="preview-note">Правила сверены ${dateLabel}. ${external(promo.source, 'Портал ГУ ВП')}</p>`;
+    <h3 class="study-heading">Баллы за работы</h3>${catalog}<p class="preview-note">Правила сверены ${dateLabel}. ${external(promo.source, 'Правила в исходном проекте')}</p>`;
 }
 
 function topicCard(entry) {
   const topic = reference.study.topics[entry.slug];
   if (!topic) return `<section class="card"><h3>${esc(entry.title)}</h3><p class="muted">Материал темы не опубликован в открытом репозитории.</p></section>`;
-  return `<details class="topic"><summary>${esc(entry.title)} · ${topic.lectures.length}</summary><p>${external(topic.full, 'Полный текст темы')}</p>
+  return `<details class="topic"><summary>${esc(entry.title)} · ${topic.lectures.length}</summary><p>${external(topic.full, 'Полный текст на GitHub')}</p>
     <ol class="lecture-list">${topic.lectures.map(lesson => {
       const label = lesson.title.replace(/^Лекция \d+[.:]\s*/i, '');
       const parts = lesson.parts.length > 1
@@ -120,8 +120,18 @@ function studyPage(current) {
 
 
 const cabinet = 'https://vp-rmrp-service-portal.knitalbum4096.chatgpt.site/';
-const publicRoutes = new Set(['', 'promo', 'study', 'lectures', 'docs', 'forms']);
-const hubHref = (id) => (publicRoutes.has(id) ? '' : cabinet) + '#/' + id;
+const hubHref = (id) => '#/' + id;
+const accountPages = {
+  profile: ['Мой профиль', 'Имя, статик и звание для автозаполнения документов.'],
+  'new/promo': ['Рапорт на повышение', 'Работы, подтверждения и расчёт баллов для подачи рапорта.'],
+  'new/weekly': ['Еженедельный отчёт', 'Отчёт за неделю с подтверждениями выполненных работ.'],
+  'my-promo': ['Мои рапорты', 'Отправленные рапорты, статусы и комментарии проверяющего.'],
+  'payout-rules': ['Правила выплат', 'Ставки и правила для премирования.']
+};
+const cabinetRoute = (id) => id==='my-promo' ? 'promo' : id;
+const accountPage = (id) => Object.hasOwn(accountPages,id) ? accountPages[id] :
+  Object.hasOwn(byId,id) ? byId[id].slice(1) : null;
+const loginPath = (id) => id ? 'login/'+id : 'login';
 
 const iconPaths = {
   home: '<path d="m3 10 9-7 9 7v10H3z"/><path d="M9 20v-6h6v6"/>',
@@ -152,6 +162,8 @@ function navigation(current) {
     + staff.map(([label,pages])=>`<div class="group">${esc(label)}</div>${pages.map(([id,name])=>navLink(id,name)).join('')}`).join('')
     + `<div class="group">Руководство</div>${navLink('management','Разделы руководства','#/management')}`;
   select('.profile').innerHTML = icon('profile')+'<span>Мой профиль</span>';
+  if (current==='profile') select('.profile').setAttribute('aria-current','page');
+  else select('.profile').removeAttribute('aria-current');
 }
 
 function tiles(pages) {
@@ -163,6 +175,29 @@ function notFound() {
   main.innerHTML = heading('Страница не найдена') + button('', 'На главную');
 }
 
+function renderAccount(id, page) {
+  const [title, description] = page;
+  main.innerHTML = heading(title,description) +
+    `<section class="card access-card"><span class="tile-icon">${icon(id)}</span>
+    <h2>Требуется вход</h2>
+    <p class="muted">Данные этого раздела доступны в рабочем кабинете.</p>
+    <div class="actions">${button(loginPath(id),'Перейти ко входу',true)}</div></section>`;
+}
+
+function renderLogin(current) {
+  const selected = current==='login' ? '' : current.slice(6);
+  const page = selected ? accountPage(selected) : null;
+  if (selected && !page && selected!=='docs') { notFound(); return; }
+  const label = page?.[0] || (selected==='docs' ? 'Документы ВП' : '');
+  const destination = cabinet + (selected ? '#/'+cabinetRoute(selected) : '');
+  main.innerHTML = heading('Личный кабинет',label) +
+    `<section class="card access-card"><span class="tile-icon">${icon('profile')}</span>
+    <h2>Вход через ChatGPT</h2>
+    <p class="muted">Рабочий кабинет откроется в отдельной вкладке.</p>
+    <div class="actions"><a class="btn primary" href="${destination}" target="_blank" rel="noopener noreferrer">Открыть вход</a>
+      ${button(selected || '', 'Вернуться на портал')}</div></section>`;
+}
+
 function render() {
   const current = route();
   navigation(current);
@@ -171,7 +206,7 @@ function render() {
       <div class="hero-content"><p class="hero-label">Служебный портал RMRP</p>
       <h1 id="portal-title">Военная<br>полиция</h1>
       <p class="hero-copy">Курсы, переаттестация и рапорты сотрудников.</p>
-      <div class="actions"><a class="btn primary" href="${cabinet}">Открыть личный кабинет</a>
+      <div class="actions">${button('login','Открыть личный кабинет',true)}
         ${button('promo','Нормы повышения')}</div></div>
       </section>
       <section class="dashboard-section" aria-labelledby="staff-title">
@@ -188,29 +223,37 @@ function render() {
   }
   if (current==='docs') {
     main.innerHTML=heading('База','Учебные документы и инструкции для ролевой игры RMRP.')
-      + `<section class="card"><ul class="lecture-list">${Object.values(reference.study.topics).map(t=>`<li>${external(t.full,t.title)}</li>`).join('')}</ul>
-      <p><a href="${cabinet}#/docs">Документы ВП в личном кабинете</a></p></section>`;
+      + `<section class="card"><ul class="lecture-list">${Object.entries(reference.study.topics).map(([slug,t])=>`<li><a href="#/document/${slug}">${esc(t.title)}</a></li>`).join('')}</ul>
+      <p><a href="#/login/docs">Документы ВП в личном кабинете</a></p></section>`;
+    return;
+  }
+  if (current.startsWith('document/')) {
+    const slug=current.slice(9);
+    if (!Object.hasOwn(reference.study.topics,slug)) { notFound(); return; }
+    const topic=reference.study.topics[slug];
+    main.innerHTML=heading(topic.title,'Учебный материал RMRP')
+      + button('docs','Все документы') + `<section class="study-heading">${topicCard({slug,title:topic.title})}</section>`;
+    select('.topic').open=true;
     return;
   }
   if (current==='forms') {
     main.innerHTML=heading('Бланки','Выберите документ для заполнения.')
       + `<section class="card"><div class="actions"><a class="btn primary" href="${hubHref('new/promo')}">Рапорт на повышение</a>
         <a class="btn" href="${hubHref('new/weekly')}">Еженедельный отчёт</a></div>
-        <p>${external('https://reflektpro.github.io/vp-raport-offline/','Другие бланки ГУ ВП')}</p></section>`;
+        </section>`;
     return;
   }
   if (current==='promo') {
     main.innerHTML=heading('Повышение','Ступени званий, обязательные пункты и рапорты.')
       + `<section class="card"><h2>Рапорт на повышение</h2><div class="actions"><a class="btn primary" href="${hubHref('new/promo')}">Создать рапорт</a>
-        <a class="btn" href="${cabinet}#/promo">Мои рапорты</a></div></section>
+        <a class="btn" href="#/my-promo">Мои рапорты</a></div></section>
         <section class="card"><h2>Нормы повышения</h2>${promotionRules()}</section>`;
     return;
   }
   if (current==='study'||current==='lectures'||current.startsWith('course/')) { studyPage(current); return; }
-  if (Object.hasOwn(byId,current) || ['profile','new/promo','new/weekly','payout-rules'].includes(current)) {
-    location.replace(hubHref(current));
-    return;
-  }
+  if (current==='login'||current.startsWith('login/')) { renderLogin(current); return; }
+  const page=accountPage(current);
+  if (page) { renderAccount(current,page); return; }
   notFound();
 }
 

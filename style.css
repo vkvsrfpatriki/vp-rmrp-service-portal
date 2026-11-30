@@ -138,3 +138,7 @@ tbody tr:last-child>* {border-bottom:0}
   .muted,th {color:#333}
   a {color:#034e6a}
 }
+
+.access-card {max-width:620px}
+.access-card .tile-icon {margin-bottom:15px}
+.profile[aria-current=page] {color:var(--accent);background:var(--accent-bg);border-color:#514333;border-radius:9px}
