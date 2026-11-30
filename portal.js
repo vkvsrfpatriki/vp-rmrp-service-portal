@@ -190,10 +190,11 @@ function renderLogin(current) {
   if (selected && !page && selected!=='docs') { notFound(); return; }
   const label = page?.[0] || (selected==='docs' ? 'Документы ВП' : '');
   const destination = cabinet + (selected ? '#/'+cabinetRoute(selected) : '');
+  const upload = selected==='new/promo'||selected==='new/weekly';
   main.innerHTML = heading('Личный кабинет',label) +
     `<section class="card access-card"><span class="tile-icon">${icon('profile')}</span>
     <h2>Вход через ChatGPT</h2>
-    <p class="muted">Рабочий кабинет откроется в отдельной вкладке.</p>
+    <p class="muted">Рабочий кабинет откроется в отдельной вкладке.${upload ? ' В форме нажмите «Загрузить черновик» и выберите скачанный JSON.' : ''}</p>
     <div class="actions"><a class="btn primary" href="${destination}" target="_blank" rel="noopener noreferrer">Открыть вход</a>
       ${button(selected || '', 'Вернуться на портал')}</div></section>`;
 }
@@ -206,8 +207,8 @@ function render() {
       <div class="hero-content"><p class="hero-label">Служебный портал RMRP</p>
       <h1 id="portal-title">Военная<br>полиция</h1>
       <p class="hero-copy">Курсы, переаттестация и рапорты сотрудников.</p>
-      <div class="actions">${button('login','Открыть личный кабинет',true)}
-        ${button('promo','Нормы повышения')}</div></div>
+      <div class="actions">${button('new/promo','Создать рапорт',true)}
+        ${button('reports','Отчёт за неделю')}</div></div>
       </section>
       <section class="dashboard-section" aria-labelledby="staff-title">
       <div class="section-heading"><h2 id="staff-title">Разделы сотрудника</h2><a class="text-link" href="#/management">Руководство</a></div>
@@ -234,6 +235,13 @@ function render() {
     main.innerHTML=heading(topic.title,'Учебный материал RMRP')
       + button('docs','Все документы') + `<section class="study-heading">${topicCard({slug,title:topic.title})}</section>`;
     select('.topic').open=true;
+    return;
+  }
+  if (current==='new/promo'||current==='new/weekly') { renderDraft(current.slice(4)); return; }
+  if (current==='reports') {
+    main.innerHTML=heading('Еженедельные отчёты','Подготовьте отчёт за неделю или откройте историю отправок.')
+      + `<section class="card"><div class="actions">${button('new/weekly','Заполнить отчёт',true)}
+        ${button(loginPath('reports'),'История отчётов')}</div></section>`;
     return;
   }
   if (current==='forms') {
