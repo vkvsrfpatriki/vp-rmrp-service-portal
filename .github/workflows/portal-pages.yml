@@ -32,7 +32,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: |
+      - env:
+          VP_API_BASE: ${{ vars.VP_API_BASE }}
+        run: |
           mkdir -p dist
           cp .nojekyll index.html style.css portal.js drafts.js portal-hero.webp reference.json dist/
           node scripts/build-copy.mjs
