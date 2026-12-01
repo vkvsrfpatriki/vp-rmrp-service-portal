@@ -54,9 +54,9 @@ function render() {
          <div class="actions">${button(loginPath('top'),'Посмотреть рейтинг',true)}</div></section>`;
     return;
   }
-  main.innerHTML = heading(sections.reports,'Заполните черновик, отправьте отчёт и проверьте его статус.')
+  main.innerHTML = heading(sections.reports,'Заполните черновик или войдите в кабинет для отправки и проверки отчётов.')
     + `<section class="card"><div class="actions">${button('new/weekly','Заполнить отчёт',true)}
-       ${button(loginPath('reports'),'История и отправка')}</div></section>`;
+       ${button(loginPath('reports'),'Войти в кабинет')}</div></section>`;
 }
 
 function setMenu(open) {
