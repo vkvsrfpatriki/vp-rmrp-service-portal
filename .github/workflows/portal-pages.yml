@@ -1,44 +1,35 @@
-name: Publish portal and static copy
+name: Publish VP portal
 on:
   push:
     branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
-  pages: write
-  id-token: write
 concurrency:
   group: vp-rmrp-pages
   cancel-in-progress: false
 jobs:
-  publish:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/checkout@v4
-        with:
-          repository: reflektpro/vp-exam
-          ref: a4ab55dcb74be4c50193f74e0212ee0daee225ff
-          path: vp-exam
-          persist-credentials: false
-      - uses: actions/checkout@v4
-        with:
-          repository: reflektpro/vp-raport-offline
-          ref: 30c26c478cad9f05a8957f00ec8d4ea590a1c505
-          path: vp_raport_offline
-          persist-credentials: false
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - env:
-          VP_API_BASE: ${{ vars.VP_API_BASE }}
-        run: |
+      - run: |
           mkdir -p dist
           cp .nojekyll index.html style.css portal.js drafts.js portal-hero.webp reference.json dist/
-          node scripts/build-copy.mjs
-      - uses: actions/upload-pages-artifact@v3
+          node --check dist/portal.js
+          node --check dist/drafts.js
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - uses: actions/deploy-pages@v4
+        id: deployment
