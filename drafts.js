@@ -34,25 +34,6 @@ function draftPoints(rows) {
   return rows.reduce((sum,row)=>sum+(rates.get(row.work)||0)*(Number(row.qty)||0),0);
 }
 
-function draftProgress(rows,rank) {
-  const step=reference.promo.ladder.find(item=>item.rank===rank);
-  if (!step) return '<p class="muted">Выберите звание, чтобы увидеть требования.</p>';
-  const names=new Map(reference.promo.items.map(work=>[work.key,work.name]));
-  const quantities=new Map();
-  for(const row of rows) quantities.set(row.work,(quantities.get(row.work)||0)+(Number(row.qty)||0));
-  const total=draftPoints(rows);
-  const missing=Math.max(0,step.points-total);
-  const criteria=Object.entries(step.need).map(([id,wanted])=>{
-    const title=names.get(id)||id;
-    const count=quantities.get(title)||0;
-    return `<li><span>${esc(title)}</span><strong class="${count>=wanted?'complete':''}">${count} / ${wanted}</strong></li>`;
-  });
-  const courses=promotionCourses(rank);
-  return `<h3>${esc(step.rank)} → ${esc(step.to)}</h3><p>${total} из ${step.points} баллов${missing?' · осталось '+missing:''}</p>
-    ${criteria.length?`<ul class="draft-criteria">${criteria.join('')}</ul>`:''}
-    ${courses.length?`<p class="muted">Учёба: ${courses.map(courseLink).join(', ')}</p>`:''}`;
-}
-
 function draftProof(link) {
   try { return /^https?:$/.test(new URL(link).protocol); } catch { return false; }
 }
@@ -100,8 +81,7 @@ function renderDraft(kind,preview) {
         <div id="draft-lines">${entry.rows.map(draftLine).join('')}</div>
         <div class="actions"><button type="button" class="btn" id="add-draft-line">Добавить работу</button></div>
       </section>
-      ${kind==='promo'?`<section class="card"><h2>Требования к повышению</h2><div id="draft-progress">${draftProgress(entry.rows,profile.rank)}</div></section>`:''}
-      <p id="draft-result" class="muted" role="status"></p>
+        <p id="draft-result" class="muted" role="status"></p>
       <div class="actions"><button type="button" class="btn" id="save-draft">Сохранить черновик</button>
         <button class="btn primary" type="submit">Предпросмотр</button></div>
       <p class="draft-note muted">Черновик хранится в этом браузере. Для отправки скачайте его из предпросмотра и загрузите в рабочем кабинете.</p>
@@ -119,7 +99,6 @@ function renderDraft(kind,preview) {
     }))
   });
   const author=()=>({name:form.elements.author.value.trim(),staticId:form.elements.staticId.value.trim(),rank:form.elements.rank.value});
-  const update=()=>{if(kind==='promo') select('#draft-progress').innerHTML=draftProgress(values().rows,author().rank);};
   const save=()=>{
     const reports={...draftStore().reports,[kind]:values()};
     const persisted=storeDrafts({profile:author(),reports});
@@ -133,14 +112,12 @@ function renderDraft(kind,preview) {
       row.querySelector('[name=quantity]').max=direct?1000000:999;
       row.querySelector('.quantity-label').textContent=direct?'Баллы':'Количество';
     }
-    if(['work','quantity','rank'].includes(event.target.name)) update();
   });
   entries.addEventListener('click',event=>{
     const remove=event.target.closest('[data-remove-line]');
     if(!remove) return;
     remove.closest('.draft-line').remove();
     if(!entries.children.length) entries.innerHTML=draftLine();
-    update();
   });
   select('#add-draft-line').onclick=()=>{
     if(entries.children.length>=draftLimits[kind]) { status.textContent='Достигнут лимит строк.'; return; }
